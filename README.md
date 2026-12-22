@@ -19,7 +19,7 @@ Hi, I'm **Gokulraj J**, an aspiring **Data Analyst** focused on transforming raw
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,mysql,postgres,github,vscode,openai,claude&theme=dark" alt="Python, MySQL, PostgreSQL, GitHub, VS Code, OpenAI and Claude">
+<img src="https://skillicons.dev/icons?i=python,mysql,postgres,github,vscode,openai,claude&theme=dark" alt="Python, MySQL, PostgreSQL, GitHub, VS Code">
 
 <br><br>
 
