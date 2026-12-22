@@ -27,7 +27,7 @@ Hi, I'm **Gokulraj J**, an aspiring **Data Analyst** focused on transforming raw
 <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=111827">
 <img src="https://img.shields.io/badge/Power_Query-5B2C91?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white">
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white">
-<img src="https://cdn.simpleicons.org/openai/FFFFFF" height="48" width="48" alt="OpenAI">
+<img src="https://cdn.jsdelivr.net/npm/simple-icons@v16/icons/openai.svg" width="48" height="48" alt="OpenAI">
 <img src="https://cdn.simpleicons.org/anthropic/D97757" height="48" alt="Anthropic">
 
 
