@@ -19,7 +19,7 @@ Hi, I'm **Gokulraj J**, an aspiring **Data Analyst** focused on transforming raw
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,mysql,postgres,github,vscode&theme=dark" alt="Python, MySQL, PostgreSQL, GitHub and VS Code">
+<img src="https://skillicons.dev/icons?i=python,mysql,postgres,github,vscode,openai,claude&theme=dark" alt="Python, MySQL, PostgreSQL, GitHub, VS Code, OpenAI and Claude">
 
 <br><br>
 
@@ -27,8 +27,6 @@ Hi, I'm **Gokulraj J**, an aspiring **Data Analyst** focused on transforming raw
 <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=111827">
 <img src="https://img.shields.io/badge/Power_Query-5B2C91?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white">
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white">
-<img src="https://img.shields.io/badge/ChatGPT-OpenAI-10A37F?style=for-the-badge&logo=openai&logoColor=white">
-<img src="https://img.shields.io/badge/Claude-Anthropic-D97757?style=for-the-badge&logo=anthropic&logoColor=white">
 
 
 </div>
