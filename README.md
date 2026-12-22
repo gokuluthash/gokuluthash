@@ -18,8 +18,8 @@ Hi, I'm **Gokulraj J**, an aspiring **Data Analyst** focused on transforming raw
 ## my perfect stack
 
 <div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,mysql,postgres,github,vscode,openai,claude&theme=dark" alt="Python, MySQL, PostgreSQL, GitHub, VS Code">
+  <p>
+    <img src="https://skillicons.dev/icons?i=python,mysql,postgres,github,vscode&theme=dark" height="48" alt="Python, MySQL, PostgreSQL, GitHub and VS Code">
 
 <br><br>
 
