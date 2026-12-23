@@ -82,6 +82,11 @@ Hi, I'm **Gokulraj J**, an aspiring **Data Analyst** focused on transforming raw
 
 *Build with curiosity · Learn with purpose · Analyze with impact*
 
-[LinkedIn](https://www.linkedin.com/in/gokuluthash) · [HackerRank](https://www.hackerrank.com/profile/gokuluthash) · [GitHub](https://github.com/gokuluthash)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gokuluthash/)
+[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gokuluthash)
+[![Email](https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gokuluthash@gmail.com)
 
 </div>
+
+
+
