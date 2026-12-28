@@ -51,22 +51,32 @@ Hi, I'm **Gokulraj J**, an aspiring **Data Analyst** focused on transforming raw
 <div align="center">
 
 <a href="https://github.com/gokuluthash">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=gokuluthash&show_icons=true&hide_border=true&bg_color=0B1220&title_color=5EEAD4&icon_color=5EEAD4&text_color=DCE7F4" alt="GitHub statistics">
+  <img height="170"
+       src="https://github-readme-stats.vercel.app/api?username=gokuluthash&show_icons=true&hide_border=true&bg_color=0B1220&title_color=5EEAD4&icon_color=5EEAD4&text_color=DCE7F4"
+       alt="GitHub Statistics">
 </a>
+
 <a href="https://github.com/gokuluthash">
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gokuluthash&layout=compact&hide_border=true&bg_color=0B1220&title_color=5EEAD4&text_color=DCE7F4" alt="Top languages">
+  <img height="170"
+       src="https://github-readme-stats.vercel.app/api/top-langs/?username=gokuluthash&layout=compact&hide_border=true&bg_color=0B1220&title_color=5EEAD4&text_color=DCE7F4"
+       alt="Top Languages">
 </a>
 
-<br>
+<br><br>
 
-<img src="https://streak-stats.demolab.com?user=gokuluthash&hide_border=true&background=0B1220&ring=5EEAD4&fire=5EEAD4&currStreakLabel=5EEAD4&sideLabels=DCE7F4&dates=8293A8&currStreakNum=FFFFFF&sideNums=FFFFFF" width="75%" alt="GitHub contribution streak">
+<img
+  src="https://streak-stats.demolab.com?user=gokuluthash&hide_border=true&background=0B1220&ring=5EEAD4&fire=5EEAD4&currStreakLabel=5EEAD4&sideLabels=DCE7F4&dates=8293A8&currStreakNum=FFFFFF&sideNums=FFFFFF"
+  width="75%"
+  alt="GitHub Contribution Streak">
 
-<br>
+<br><br>
 
-<img src="https://raw.githubusercontent.com/gokuluthash/gokuluthash/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated contribution snake">
+<img
+  src="https://raw.githubusercontent.com/gokuluthash/gokuluthash/output/github-contribution-grid-snake-dark.svg"
+  width="100%"
+  alt="Contribution Snake">
 
 </div>
-
 ## featured repositories
 
 - [FNP Sales Analysis](https://github.com/gokuluthash/FNP-Sales-Analysis) — Excel-based sales analysis, data cleaning and business insights.
