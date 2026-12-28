@@ -68,7 +68,6 @@ Hi, I'm **Gokulraj J**, an aspiring **Data Analyst** focused on transforming raw
   src="https://streak-stats.demolab.com?user=gokuluthash&hide_border=true&background=0B1220&ring=5EEAD4&fire=5EEAD4&currStreakLabel=5EEAD4&sideLabels=DCE7F4&dates=8293A8&currStreakNum=FFFFFF&sideNums=FFFFFF"
   width="75%"
   alt="GitHub Contribution Streak">
-
 <br><br>
 <img
   src="https://raw.githubusercontent.com/gokuluthash/gokuluthash/output/github-contribution-grid-snake-dark.svg"
