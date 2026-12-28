@@ -70,7 +70,6 @@ Hi, I'm **Gokulraj J**, an aspiring **Data Analyst** focused on transforming raw
   alt="GitHub Contribution Streak">
 
 <br><br>
-
 <img
   src="https://raw.githubusercontent.com/gokuluthash/gokuluthash/output/github-contribution-grid-snake-dark.svg"
   width="100%"
