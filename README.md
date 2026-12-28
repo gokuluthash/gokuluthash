@@ -48,25 +48,22 @@ Hi, I'm **Gokulraj J**, an aspiring **Data Analyst** focused on transforming raw
 
 ## Numbers matter? ohhh yes.
 
+## Numbers matter? ohhh yes.
+
 <div align="center">
 
 <a href="https://github.com/gokuluthash">
-  <img src="https://github-readme-stats.vercel.app/api?username=gokuluthash&show_icons=true" height="170" alt="GitHub Stats">
+<img src="https://github-stats-extended.vercel.app/api?username=gokuluthash&show_icons=true&hide_border=true&bg_color=0B1220&title_color=5EEAD4&icon_color=5EEAD4&text_color=DCE7F4" height="180" alt="GitHub Statistics">
 </a>
 
 <a href="https://github.com/gokuluthash">
-  <img height="170"
-       src="https://github-readme-stats.vercel.app/api/top-langs/?username=gokuluthash&layout=compact&hide_border=true&bg_color=0B1220&title_color=5EEAD4&text_color=DCE7F4"
-       alt="Top Languages">
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=gokuluthash&layout=compact&hide_border=true&bg_color=0B1220&title_color=5EEAD4&text_color=DCE7F4" height="180" alt="Most Used Languages">
 </a>
 
 <br><br>
 
-<img
-  src="https://streak-stats.demolab.com?user=gokuluthash&hide_border=true&background=0B1220&ring=5EEAD4&fire=5EEAD4&currStreakLabel=5EEAD4&sideLabels=DCE7F4&dates=8293A8&currStreakNum=FFFFFF&sideNums=FFFFFF"
-  width="75%"
-  alt="GitHub Contribution Streak">
-<br><br>
+<img src="https://streak-stats.demolab.com?user=gokuluthash&hide_border=true&background=0B1220&ring=5EEAD4&fire=5EEAD4&currStreakLabel=5EEAD4&sideLabels=DCE7F4&dates=8293A8&currStreakNum=FFFFFF&sideNums=FFFFFF" width="75%" alt="GitHub Streak">
+</div><br><br>
 <img
   src="https://raw.githubusercontent.com/gokuluthash/gokuluthash/output/github-contribution-grid-snake-dark.svg"
   width="100%"
