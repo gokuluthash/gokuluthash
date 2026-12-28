@@ -48,8 +48,6 @@ Hi, I'm **Gokulraj J**, an aspiring **Data Analyst** focused on transforming raw
 
 ## Numbers matter? ohhh yes.
 
-## Numbers matter? ohhh yes.
-
 <div align="center">
 
 <a href="https://github.com/gokuluthash">
@@ -61,7 +59,6 @@ Hi, I'm **Gokulraj J**, an aspiring **Data Analyst** focused on transforming raw
 </a>
 
 <br><br>
-
 <img src="https://streak-stats.demolab.com?user=gokuluthash&hide_border=true&background=0B1220&ring=5EEAD4&fire=5EEAD4&currStreakLabel=5EEAD4&sideLabels=DCE7F4&dates=8293A8&currStreakNum=FFFFFF&sideNums=FFFFFF" width="75%" alt="GitHub Streak">
 </div><br><br>
 <img
